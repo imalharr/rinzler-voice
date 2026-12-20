@@ -1,0 +1,3 @@
+numpy>=1.26
+edge-tts>=6.1
+faster-whisper>=1.0  # optional: offline fallback when GROQ_API_KEY is unset
